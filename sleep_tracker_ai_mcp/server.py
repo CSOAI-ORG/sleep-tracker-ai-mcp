@@ -4,8 +4,8 @@ import urllib.error as _meter_urlerr
 """
 Sleep Tracker AI — log sleep, analyse patterns, and get personalised recommendations. MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
-from persistence import ServerStore
+from .auth_middleware import check_access
+from .persistence import ServerStore
 
 import json
 from datetime import datetime, timezone

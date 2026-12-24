@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "sleep-tracker-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "Sleep Tracker Ai MCP server. Tools: log sleep, get sleep stats, analyze patterns. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["auth_middleware.py", "persistence.py", "server.py"]
 
 [project.scripts]
-sleep-tracker-ai-mcp = "server:main"
-sleep_tracker_ai_mcp = "server:main"
+sleep-tracker-ai-mcp = "sleep_tracker_ai_mcp.server:main"
+sleep_tracker_ai_mcp = "sleep_tracker_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["sleep_tracker_ai_mcp"]
